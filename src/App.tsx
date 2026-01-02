@@ -325,7 +325,7 @@
               ))}
               <div className="hr" />
               <div className="muted" style={{ fontSize: 12, lineHeight: 1.45 }}>
-                Bu sayfa, hocanıza “MEYAM fikrini” somutlaştırmak için hazırlanmış bir <b>ön gösterimdir</b>.
+                Bu sayfa “MEYAM Modelini” somutlaştırmak için hazırlanmış bir <b>ön gösterimdir</b>.
                 Gerçek sürümde harita, canlı veri, kullanıcı yetkileri ve güvenlik katmanları eklenecektir.
               </div>
             </div>
